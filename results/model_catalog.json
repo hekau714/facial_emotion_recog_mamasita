@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "name": "small_cnn",
+      "checkpoint": "results/schedule_study/cnn_onecycle80/best.pt",
+      "sha256": "66f17bb349701bd4ef53d1fe883169571d6ff826f9f6c73fb52dcc61a49e7b00",
+      "bytes": 1756257,
+      "classes": [
+        "angry",
+        "fear",
+        "happy",
+        "sad",
+        "surprised"
+      ],
+      "channels": [
+        32,
+        64,
+        128
+      ],
+      "parameters": 435109,
+      "best_epoch": 61,
+      "epochs_completed": 80,
+      "shared_test": {
+        "samples": 3836,
+        "macro_precision": 0.6875070095738044,
+        "macro_recall": 0.6975959785870922,
+        "macro_f1": 0.6913544997989177,
+        "accuracy": 0.720281543274244
+      }
+    },
+    {
+      "name": "wide_cnn",
+      "checkpoint": "results/wide_cnn_study/cnn_wide_onecycle80/best.pt",
+      "sha256": "a36f7c4eebbc78a4be6deea5248ec9672c93766a824abedf440d62d1f96ccf92",
+      "bytes": 21137497,
+      "classes": [
+        "angry",
+        "fear",
+        "happy",
+        "sad",
+        "surprised"
+      ],
+      "channels": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "parameters": 5276741,
+      "best_epoch": 58,
+      "epochs_completed": 80,
+      "shared_test": {
+        "samples": 3836,
+        "macro_precision": 0.7008542742235806,
+        "macro_recall": 0.7057262502157625,
+        "macro_f1": 0.7017145863913676,
+        "accuracy": 0.7335766423357665
+      }
+    },
+    {
+      "name": "mlp",
+      "checkpoint": "results/balancing/mlp_balanced_ce/best.pt",
+      "sha256": "333d82613b9c73c3d1a208c7dee8f88b4dec0552a375c767e9c043d0179c99ff",
+      "bytes": 76413,
+      "classes": [
+        "angry",
+        "fear",
+        "happy",
+        "sad",
+        "surprised"
+      ],
+      "channels": null,
+      "parameters": 17669,
+      "best_epoch": 24,
+      "epochs_completed": 32,
+      "shared_test": {
+        "samples": 3836,
+        "macro_precision": 0.5708868888969841,
+        "macro_recall": 0.5887083453735957,
+        "macro_f1": 0.5737978043338495,
+        "accuracy": 0.616266944734098
+      }
+    }
+  ]
+}

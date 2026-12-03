@@ -1,0 +1,16 @@
+{
+  "device": "NVIDIA GeForce RTX 4060",
+  "channels": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "parameters": 5276741,
+  "batch_size": 128,
+  "dtype": "float32",
+  "peak_allocated_mib": 737.27783203125,
+  "peak_reserved_mib": 1122.0,
+  "median_synthetic_update_seconds": 0.05879359999926237,
+  "scope": "Synthetic full-batch optimizer updates on a disposable model; no project checkpoint is changed."
+}

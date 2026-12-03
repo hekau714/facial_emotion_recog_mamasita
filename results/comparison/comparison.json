@@ -1,0 +1,37 @@
+{
+  "models": [
+    {
+      "model": "cnn",
+      "samples": 3836,
+      "accuracy": 0.6746611053180396,
+      "balanced_accuracy": 0.6468000187678714,
+      "macro_f1": 0.63642643514553,
+      "weighted_f1": 0.6697580287410143,
+      "cross_entropy": 0.8099542815081751,
+      "macro_roc_auc_ovr": 0.9026726015901515,
+      "parameters": 435109,
+      "forward_ms_median": 1.303600000028382,
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 4060"
+    },
+    {
+      "model": "mlp",
+      "samples": 3836,
+      "accuracy": 0.6131386861313869,
+      "balanced_accuracy": 0.5841094725528787,
+      "macro_f1": 0.5736482170627198,
+      "weighted_f1": 0.6115046435779453,
+      "cross_entropy": 0.9680747438544806,
+      "macro_roc_auc_ovr": 0.8618092706353618,
+      "parameters": 17669,
+      "forward_ms_median": 0.36699999964184826,
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 4060"
+    }
+  ],
+  "shared_test_samples": 3836,
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "smoke_run": false,
+  "timing_comparable": true
+}

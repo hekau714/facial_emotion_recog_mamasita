@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "baseline_checkpoints_unchanged": true,
+  "feature_archive_unchanged": true,
+  "manifest_unchanged": true,
+  "original_retained_image_pixel_hashes_verified": 27486,
+  "fixed_validation_based_selection": true,
+  "report_checks": {
+    "same_test_ids_and_labels": true,
+    "same_validation_ids_and_labels_within_model": true,
+    "test_metrics_recomputed": true,
+    "frozen_checkpoint_hashes_verified": true
+  },
+  "runs": {
+    "cnn_balanced_ce": {
+      "checkpoint_sha256": "bf40cd9fdde7478909d920b21dbd78d5c6690866327ec9b7e91defeb29cc7ba6",
+      "epochs": 40,
+      "selected_epoch": 35,
+      "observed_training_proportions": [
+        0.199606288981289,
+        0.19976611226611227,
+        0.20029235966735967,
+        0.20039890852390851,
+        0.19993633056133056
+      ],
+      "unchanged_validation_counts": true,
+      "test_report_created_after_selection": true
+    },
+    "cnn_balanced_ce_noaug": {
+      "checkpoint_sha256": "4a9606628626fb5a96a340a8a4c3605958c715376d02c0d321ca47af8b31b1f3",
+      "epochs": 36,
+      "selected_epoch": 28,
+      "observed_training_proportions": [
+        0.19979643104643105,
+        0.1998339685839686,
+        0.20028297528297528,
+        0.20031040656040655,
+        0.19977621852621852
+      ],
+      "unchanged_validation_counts": true,
+      "test_report_created_after_selection": true
+    },
+    "cnn_balanced_focal": {
+      "checkpoint_sha256": "1b973d09c4d48c65d244676764505d56166820f5d5165148ca981f7221f50ad3",
+      "epochs": 40,
+      "selected_epoch": 37,
+      "observed_training_proportions": [
+        0.199606288981289,
+        0.19976611226611227,
+        0.20029235966735967,
+        0.20039890852390851,
+        0.19993633056133056
+      ],
+      "unchanged_validation_counts": true,
+      "test_report_created_after_selection": true
+    },
+    "cnn_balanced_ce_reviewed": {
+      "checkpoint_sha256": "fad74db1e37a5373bc9f46f64c0515795af691faf7a9f1170f8f1fdea400afb2",
+      "epochs": 40,
+      "selected_epoch": 38,
+      "observed_training_proportions": [
+        0.1999285194427116,
+        0.20037689748388438,
+        0.1999805053025577,
+        0.19941385943023499,
+        0.20030021834061135
+      ],
+      "unchanged_validation_counts": true,
+      "test_report_created_after_selection": true
+    },
+    "mlp_balanced_ce": {
+      "checkpoint_sha256": "333d82613b9c73c3d1a208c7dee8f88b4dec0552a375c767e9c043d0179c99ff",
+      "epochs": 32,
+      "selected_epoch": 24,
+      "observed_training_proportions": [
+        0.1986493570030752,
+        0.19992486720715683,
+        0.20122134470226447,
+        0.19936923399496784,
+        0.20083519709253564
+      ],
+      "unchanged_validation_counts": true,
+      "test_report_created_after_selection": true
+    },
+    "mlp_balanced_focal": {
+      "checkpoint_sha256": "d3caf91b30db63a3e910d95ce39bf05c150164fed862bbb26f34a9c1b6aaed6a",
+      "epochs": 30,
+      "selected_epoch": 22,
+      "observed_training_proportions": [
+        0.19848103625011648,
+        0.20002609262883236,
+        0.2013139502376293,
+        0.19938309570403503,
+        0.20079582517938682
+      ],
+      "unchanged_validation_counts": true,
+      "test_report_created_after_selection": true
+    },
+    "mlp_balanced_ce_reviewed": {
+      "checkpoint_sha256": "a06d5818c60abc44e0cc9b4b21404e6e8109dd57048c42a107f8be7667551802",
+      "epochs": 24,
+      "selected_epoch": 16,
+      "observed_training_proportions": [
+        0.19962345748052046,
+        0.20136403459717406,
+        0.19877064459605562,
+        0.20035976587257204,
+        0.19988209745367783
+      ],
+      "unchanged_validation_counts": true,
+      "test_report_created_after_selection": true
+    }
+  }
+}

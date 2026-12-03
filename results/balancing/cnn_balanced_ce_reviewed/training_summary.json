@@ -1,0 +1,7 @@
+{
+  "best_epoch": 38,
+  "best_val_macro_f1": 0.6400009598962301,
+  "epochs_completed": 40,
+  "training_seconds": 674.6337640000002,
+  "smoke_run": false
+}

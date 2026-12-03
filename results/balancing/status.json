@@ -1,0 +1,12 @@
+{
+  "phase": "complete",
+  "runs": {
+    "cnn_balanced_ce": "trained",
+    "cnn_balanced_ce_noaug": "trained",
+    "cnn_balanced_focal": "trained",
+    "cnn_balanced_ce_reviewed": "trained",
+    "mlp_balanced_ce": "trained",
+    "mlp_balanced_focal": "trained",
+    "mlp_balanced_ce_reviewed": "trained"
+  }
+}

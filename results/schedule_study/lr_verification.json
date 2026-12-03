@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "updates_verified": 12080,
+  "full_curve_matches_independent_reference": true,
+  "maximum_absolute_difference": 0.0,
+  "initial_lr": 7.999999999999999e-05,
+  "peak_lr": 0.002,
+  "final_used_lr": 8e-09,
+  "mlp_checkpoint_unchanged": true
+}

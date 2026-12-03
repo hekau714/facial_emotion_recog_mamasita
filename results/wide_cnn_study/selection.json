@@ -1,0 +1,10 @@
+{
+  "preferred": "wide80",
+  "baseline_val_macro_f1": 0.6757524163202863,
+  "wide_val_macro_f1": 0.6875263849811261,
+  "selection_rule": "Prefer the architecture with higher best validation macro-F1; freeze the preference before new test evaluation.",
+  "baseline_checkpoint_sha256": "66f17bb349701bd4ef53d1fe883169571d6ff826f9f6c73fb52dcc61a49e7b00",
+  "wide_checkpoint_sha256": "a36f7c4eebbc78a4be6deea5248ec9672c93766a824abedf440d62d1f96ccf92",
+  "test_results_used_for_selection": false,
+  "frozen_at_utc": "2026-12-03T20:47:45.159413+00:00"
+}

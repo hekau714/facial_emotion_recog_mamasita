@@ -1,0 +1,19 @@
+{
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.5",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4060",
+  "seed": 42,
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "train_samples": 17885,
+  "val_samples": 3833,
+  "class_weights": [
+    1.1967213153839111,
+    1.1670472621917725,
+    0.5970622897148132,
+    0.9722750782966614,
+    1.65525221824646
+  ],
+  "reproducibility": "Seeds and deterministic cuDNN are set; exact results can vary across hardware/library versions."
+}

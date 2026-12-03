@@ -1,0 +1,57 @@
+{
+  "samples": 4123,
+  "accuracy": 0.7028862478777589,
+  "balanced_accuracy": 0.6805510309161191,
+  "macro_precision": 0.673528103343586,
+  "macro_recall": 0.6805510309161191,
+  "macro_f1": 0.6757524163202863,
+  "weighted_f1": 0.7014595248059671,
+  "cross_entropy": 0.8440635269713676,
+  "macro_roc_auc_ovr": 0.9081659059880179,
+  "confusion_matrix": [
+    [
+      436,
+      78,
+      35,
+      133,
+      26
+    ],
+    [
+      100,
+      327,
+      30,
+      193,
+      71
+    ],
+    [
+      35,
+      28,
+      1168,
+      49,
+      40
+    ],
+    [
+      121,
+      136,
+      36,
+      580,
+      14
+    ],
+    [
+      24,
+      45,
+      17,
+      14,
+      387
+    ]
+  ],
+  "model": "cnn",
+  "best_epoch": 61,
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "fear_precision": 0.5325732899022801,
+  "fear_recall": 0.4535367545076283,
+  "fear_f1": 0.4898876404494382,
+  "split": "val",
+  "smoke_run": false
+}

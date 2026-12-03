@@ -1,0 +1,18 @@
+{
+  "src/facial_emotion_recog_mamasita/cli.py": "6907e41a293f70a2867e0b9f6de5ee115b0537bcd78eaa063c358106b87e86cd",
+  "src/facial_emotion_recog_mamasita/data.py": "20f7c717f069f1d60e4263b19175a6c7d79f403b7f48fed71d8e476b3028a85f",
+  "src/facial_emotion_recog_mamasita/datasets.py": "031a6ca667d3e512ae4bcc6c58ec0c85581c6b390ffce1cac8dea61400f571c5",
+  "src/facial_emotion_recog_mamasita/evaluation.py": "a8e5c92eebfb392713676af0b3c7351899a741aff4aae7f08c0a9f5945748929",
+  "src/facial_emotion_recog_mamasita/inference.py": "eed5adb26a06ff3f5a0905170b3a73d353d3324709d87800f583f6d237ceb110",
+  "src/facial_emotion_recog_mamasita/models.py": "3d595dbc5c89ee92a574a56516babd35dc5aecc54b3180ec84a1e30ff8a59df0",
+  "src/facial_emotion_recog_mamasita/plots.py": "c96e67a939a898c31fdefeb209ff6fb6f4fe219d501f2c359f0512e11e957107",
+  "src/facial_emotion_recog_mamasita/training.py": "cb92d7a01b79740f3228ac3323c57c60dc276992b86f9089a2bf7e038a7b109a",
+  "src/facial_emotion_recog_mamasita/__init__.py": "3fb20674bb946e6abeb629afb2595e1e262d58de9785c187400f8e4b2d1c61b1",
+  "src/facial_emotion_recog_mamasita/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+  "scripts/build_notebooks.py": "bb511eabb0ead8f5cdf49b0274dbf37e4657af439fa1fe9f5cb6a6690a269e4b",
+  "scripts/compare_models.py": "1f4bb3e98aa47b7bfa2e12e4d6ac2d81f21b3391db4b73719f68361d5fa4032f",
+  "scripts/prepare_data.py": "124e12fff81d2661379024ee094322ce3030e732ed8a1f7d05f422c571eee1da",
+  "scripts/train_cnn.py": "867f03d3ce3d46d7c6bcd0835052ab8bfd1201470b70495c656cf5f51360c770",
+  "scripts/train_mlp.py": "2175f2d396080aefab04f6bdad07514e5f276c68345c7faec479cb519aafba5d",
+  "scripts/webcam.py": "2b294adc74f2e8a96a9c52162a1ed83aeff03e5b2b2dfdf300fba7080ce68230"
+}

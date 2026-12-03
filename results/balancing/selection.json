@@ -1,0 +1,704 @@
+{
+  "selection_rule": "Highest validation macro-F1 within each model family, including the original baseline.",
+  "selected": {
+    "cnn": {
+      "name": "cnn_balanced_ce",
+      "model": "cnn",
+      "run_dir": "results\\balancing\\cnn_balanced_ce",
+      "validation": {
+        "samples": 4123,
+        "accuracy": 0.6754790201309726,
+        "balanced_accuracy": 0.6499046255077359,
+        "macro_precision": 0.6445165719973609,
+        "macro_recall": 0.6499046255077359,
+        "macro_f1": 0.6445653633468109,
+        "weighted_f1": 0.6732278000577017,
+        "cross_entropy": 0.810321167784465,
+        "macro_roc_auc_ovr": 0.8999227975836057,
+        "confusion_matrix": [
+          [
+            412,
+            69,
+            36,
+            159,
+            32
+          ],
+          [
+            102,
+            281,
+            30,
+            232,
+            76
+          ],
+          [
+            44,
+            21,
+            1137,
+            65,
+            53
+          ],
+          [
+            106,
+            132,
+            46,
+            588,
+            15
+          ],
+          [
+            23,
+            66,
+            21,
+            10,
+            367
+          ]
+        ],
+        "model": "cnn",
+        "best_epoch": 35,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.4938488576449912,
+        "fear_recall": 0.3897364771151179,
+        "fear_f1": 0.4356589147286822,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "bf40cd9fdde7478909d920b21dbd78d5c6690866327ec9b7e91defeb29cc7ba6"
+    },
+    "mlp": {
+      "name": "mlp_balanced_ce",
+      "model": "mlp",
+      "run_dir": "results\\balancing\\mlp_balanced_ce",
+      "validation": {
+        "samples": 3833,
+        "accuracy": 0.6217062353248108,
+        "balanced_accuracy": 0.596615677339893,
+        "macro_precision": 0.5770403804136102,
+        "macro_recall": 0.596615677339893,
+        "macro_f1": 0.5800576818249447,
+        "weighted_f1": 0.6182323287661129,
+        "cross_entropy": 0.9548363574755939,
+        "macro_roc_auc_ovr": 0.8650308097040931,
+        "confusion_matrix": [
+          [
+            335,
+            89,
+            40,
+            137,
+            40
+          ],
+          [
+            106,
+            187,
+            26,
+            214,
+            134
+          ],
+          [
+            54,
+            45,
+            1020,
+            78,
+            73
+          ],
+          [
+            122,
+            97,
+            43,
+            485,
+            40
+          ],
+          [
+            26,
+            45,
+            19,
+            22,
+            356
+          ]
+        ],
+        "model": "mlp",
+        "best_epoch": 24,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.4038876889848812,
+        "fear_recall": 0.280359820089955,
+        "fear_f1": 0.3309734513274336,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "333d82613b9c73c3d1a208c7dee8f88b4dec0552a375c767e9c043d0179c99ff"
+    }
+  },
+  "candidates": [
+    {
+      "name": "baseline_cnn",
+      "model": "cnn",
+      "run_dir": "results/cnn",
+      "validation": {
+        "samples": 4123,
+        "accuracy": 0.6628668445306816,
+        "balanced_accuracy": 0.6375080396217483,
+        "macro_precision": 0.6294749652775868,
+        "macro_recall": 0.6375080396217483,
+        "macro_f1": 0.6277846467213,
+        "weighted_f1": 0.6560240466874745,
+        "cross_entropy": 0.8519913632978497,
+        "macro_roc_auc_ovr": 0.8899824445024984,
+        "confusion_matrix": [
+          [
+            448,
+            64,
+            40,
+            144,
+            12
+          ],
+          [
+            134,
+            215,
+            38,
+            245,
+            89
+          ],
+          [
+            53,
+            20,
+            1125,
+            70,
+            52
+          ],
+          [
+            151,
+            92,
+            52,
+            579,
+            13
+          ],
+          [
+            21,
+            62,
+            26,
+            12,
+            366
+          ]
+        ],
+        "model": "cnn",
+        "best_epoch": 22,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.4746136865342163,
+        "fear_recall": 0.29819694868238555,
+        "fear_f1": 0.36626916524701875,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "2a764c7f23219e188fb3a12dad1b65a29fbb966f843e57d41f659953dbe0fa73"
+    },
+    {
+      "name": "baseline_mlp",
+      "model": "mlp",
+      "run_dir": "results/mlp",
+      "validation": {
+        "samples": 3833,
+        "accuracy": 0.6057918079833029,
+        "balanced_accuracy": 0.5776263962425208,
+        "macro_precision": 0.5635863471817939,
+        "macro_recall": 0.5776263962425208,
+        "macro_f1": 0.5654072050660736,
+        "weighted_f1": 0.6037445721745663,
+        "cross_entropy": 0.9706925873521247,
+        "macro_roc_auc_ovr": 0.8609875545730642,
+        "confusion_matrix": [
+          [
+            317,
+            84,
+            36,
+            162,
+            42
+          ],
+          [
+            104,
+            170,
+            26,
+            252,
+            115
+          ],
+          [
+            60,
+            76,
+            1005,
+            78,
+            51
+          ],
+          [
+            133,
+            97,
+            41,
+            492,
+            24
+          ],
+          [
+            25,
+            55,
+            20,
+            30,
+            338
+          ]
+        ],
+        "model": "mlp",
+        "best_epoch": 6,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.35269709543568467,
+        "fear_recall": 0.25487256371814093,
+        "fear_f1": 0.2959094865100087,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "41ba3788c9a50f1753ab345c111aba6dd2c6ee1300c8b7f2cfbee5f3ef553959"
+    },
+    {
+      "name": "cnn_balanced_ce",
+      "model": "cnn",
+      "run_dir": "results\\balancing\\cnn_balanced_ce",
+      "validation": {
+        "samples": 4123,
+        "accuracy": 0.6754790201309726,
+        "balanced_accuracy": 0.6499046255077359,
+        "macro_precision": 0.6445165719973609,
+        "macro_recall": 0.6499046255077359,
+        "macro_f1": 0.6445653633468109,
+        "weighted_f1": 0.6732278000577017,
+        "cross_entropy": 0.810321167784465,
+        "macro_roc_auc_ovr": 0.8999227975836057,
+        "confusion_matrix": [
+          [
+            412,
+            69,
+            36,
+            159,
+            32
+          ],
+          [
+            102,
+            281,
+            30,
+            232,
+            76
+          ],
+          [
+            44,
+            21,
+            1137,
+            65,
+            53
+          ],
+          [
+            106,
+            132,
+            46,
+            588,
+            15
+          ],
+          [
+            23,
+            66,
+            21,
+            10,
+            367
+          ]
+        ],
+        "model": "cnn",
+        "best_epoch": 35,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.4938488576449912,
+        "fear_recall": 0.3897364771151179,
+        "fear_f1": 0.4356589147286822,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "bf40cd9fdde7478909d920b21dbd78d5c6690866327ec9b7e91defeb29cc7ba6"
+    },
+    {
+      "name": "cnn_balanced_ce_noaug",
+      "model": "cnn",
+      "run_dir": "results\\balancing\\cnn_balanced_ce_noaug",
+      "validation": {
+        "samples": 4123,
+        "accuracy": 0.6546204220227989,
+        "balanced_accuracy": 0.6273113442185498,
+        "macro_precision": 0.6420219331260373,
+        "macro_recall": 0.6273113442185498,
+        "macro_f1": 0.632417246896949,
+        "weighted_f1": 0.6576014211136536,
+        "cross_entropy": 1.2743914992511851,
+        "macro_roc_auc_ovr": 0.8820861740019647,
+        "confusion_matrix": [
+          [
+            395,
+            91,
+            36,
+            180,
+            6
+          ],
+          [
+            99,
+            308,
+            34,
+            230,
+            50
+          ],
+          [
+            66,
+            30,
+            1096,
+            93,
+            35
+          ],
+          [
+            110,
+            155,
+            46,
+            569,
+            7
+          ],
+          [
+            14,
+            85,
+            28,
+            29,
+            331
+          ]
+        ],
+        "model": "cnn",
+        "best_epoch": 28,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.46038863976083705,
+        "fear_recall": 0.42718446601941745,
+        "fear_f1": 0.44316546762589926,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "4a9606628626fb5a96a340a8a4c3605958c715376d02c0d321ca47af8b31b1f3"
+    },
+    {
+      "name": "cnn_balanced_focal",
+      "model": "cnn",
+      "run_dir": "results\\balancing\\cnn_balanced_focal",
+      "validation": {
+        "samples": 4123,
+        "accuracy": 0.6495270434149891,
+        "balanced_accuracy": 0.6320047571094347,
+        "macro_precision": 0.6098377451945,
+        "macro_recall": 0.6320047571094347,
+        "macro_f1": 0.6153651922185113,
+        "weighted_f1": 0.645350857266164,
+        "cross_entropy": 0.8724417568667465,
+        "macro_roc_auc_ovr": 0.8903375822082484,
+        "confusion_matrix": [
+          [
+            457,
+            69,
+            36,
+            121,
+            25
+          ],
+          [
+            160,
+            226,
+            28,
+            186,
+            121
+          ],
+          [
+            63,
+            27,
+            1114,
+            49,
+            67
+          ],
+          [
+            184,
+            155,
+            42,
+            488,
+            18
+          ],
+          [
+            19,
+            53,
+            16,
+            6,
+            393
+          ]
+        ],
+        "model": "cnn",
+        "best_epoch": 37,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.42641509433962266,
+        "fear_recall": 0.31345353675450766,
+        "fear_f1": 0.3613109512390088,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "1b973d09c4d48c65d244676764505d56166820f5d5165148ca981f7221f50ad3"
+    },
+    {
+      "name": "cnn_balanced_ce_reviewed",
+      "model": "cnn",
+      "run_dir": "results\\balancing\\cnn_balanced_ce_reviewed",
+      "validation": {
+        "samples": 4123,
+        "accuracy": 0.6723259762308998,
+        "balanced_accuracy": 0.6502669907641778,
+        "macro_precision": 0.6399747061362708,
+        "macro_recall": 0.6502669907641778,
+        "macro_f1": 0.6400009598962301,
+        "weighted_f1": 0.6675128280733565,
+        "cross_entropy": 0.8263774890210762,
+        "macro_roc_auc_ovr": 0.8992980582639065,
+        "confusion_matrix": [
+          [
+            435,
+            62,
+            34,
+            150,
+            27
+          ],
+          [
+            125,
+            245,
+            33,
+            233,
+            85
+          ],
+          [
+            54,
+            17,
+            1130,
+            63,
+            56
+          ],
+          [
+            140,
+            114,
+            42,
+            577,
+            14
+          ],
+          [
+            15,
+            47,
+            24,
+            16,
+            385
+          ]
+        ],
+        "model": "cnn",
+        "best_epoch": 38,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.5051546391752577,
+        "fear_recall": 0.33980582524271846,
+        "fear_f1": 0.40630182421227196,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "fad74db1e37a5373bc9f46f64c0515795af691faf7a9f1170f8f1fdea400afb2"
+    },
+    {
+      "name": "mlp_balanced_ce",
+      "model": "mlp",
+      "run_dir": "results\\balancing\\mlp_balanced_ce",
+      "validation": {
+        "samples": 3833,
+        "accuracy": 0.6217062353248108,
+        "balanced_accuracy": 0.596615677339893,
+        "macro_precision": 0.5770403804136102,
+        "macro_recall": 0.596615677339893,
+        "macro_f1": 0.5800576818249447,
+        "weighted_f1": 0.6182323287661129,
+        "cross_entropy": 0.9548363574755939,
+        "macro_roc_auc_ovr": 0.8650308097040931,
+        "confusion_matrix": [
+          [
+            335,
+            89,
+            40,
+            137,
+            40
+          ],
+          [
+            106,
+            187,
+            26,
+            214,
+            134
+          ],
+          [
+            54,
+            45,
+            1020,
+            78,
+            73
+          ],
+          [
+            122,
+            97,
+            43,
+            485,
+            40
+          ],
+          [
+            26,
+            45,
+            19,
+            22,
+            356
+          ]
+        ],
+        "model": "mlp",
+        "best_epoch": 24,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.4038876889848812,
+        "fear_recall": 0.280359820089955,
+        "fear_f1": 0.3309734513274336,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "333d82613b9c73c3d1a208c7dee8f88b4dec0552a375c767e9c043d0179c99ff"
+    },
+    {
+      "name": "mlp_balanced_focal",
+      "model": "mlp",
+      "run_dir": "results\\balancing\\mlp_balanced_focal",
+      "validation": {
+        "samples": 3833,
+        "accuracy": 0.6190973128098095,
+        "balanced_accuracy": 0.5900372134016003,
+        "macro_precision": 0.5668171807529355,
+        "macro_recall": 0.5900372134016003,
+        "macro_f1": 0.5701254054715132,
+        "weighted_f1": 0.609390109029243,
+        "cross_entropy": 0.9947719051161096,
+        "macro_roc_auc_ovr": 0.862412594662417,
+        "confusion_matrix": [
+          [
+            323,
+            81,
+            60,
+            130,
+            47
+          ],
+          [
+            103,
+            161,
+            34,
+            225,
+            144
+          ],
+          [
+            58,
+            37,
+            1062,
+            58,
+            55
+          ],
+          [
+            136,
+            84,
+            59,
+            460,
+            48
+          ],
+          [
+            19,
+            40,
+            20,
+            22,
+            367
+          ]
+        ],
+        "model": "mlp",
+        "best_epoch": 22,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.39950372208436724,
+        "fear_recall": 0.2413793103448276,
+        "fear_f1": 0.30093457943925234,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "d3caf91b30db63a3e910d95ce39bf05c150164fed862bbb26f34a9c1b6aaed6a"
+    },
+    {
+      "name": "mlp_balanced_ce_reviewed",
+      "model": "mlp",
+      "run_dir": "results\\balancing\\mlp_balanced_ce_reviewed",
+      "validation": {
+        "samples": 3833,
+        "accuracy": 0.6175319593008087,
+        "balanced_accuracy": 0.5937423290088872,
+        "macro_precision": 0.570749301574481,
+        "macro_recall": 0.5937423290088872,
+        "macro_f1": 0.5703552207816045,
+        "weighted_f1": 0.6093111755844988,
+        "cross_entropy": 0.9582741229621129,
+        "macro_roc_auc_ovr": 0.8639296613669931,
+        "confusion_matrix": [
+          [
+            379,
+            59,
+            32,
+            126,
+            45
+          ],
+          [
+            126,
+            138,
+            27,
+            234,
+            142
+          ],
+          [
+            73,
+            42,
+            1018,
+            81,
+            56
+          ],
+          [
+            174,
+            66,
+            39,
+            472,
+            36
+          ],
+          [
+            26,
+            38,
+            16,
+            28,
+            360
+          ]
+        ],
+        "model": "mlp",
+        "best_epoch": 16,
+        "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+        "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+        "fear_precision": 0.40233236151603496,
+        "fear_recall": 0.20689655172413793,
+        "fear_f1": 0.2732673267326733,
+        "split": "val",
+        "smoke_run": false
+      },
+      "checkpoint_sha256": "a06d5818c60abc44e0cc9b4b21404e6e8109dd57048c42a107f8be7667551802"
+    }
+  ],
+  "test_results_used_for_selection": false,
+  "frozen_at_utc": "2026-12-03T19:06:02.640786+00:00",
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "mlp",
+  "prepared_dir": "datasets/prepared",
+  "features_path": "datasets/features.npz",
+  "raw_root": null,
+  "output_dir": "results/mlp",
+  "feature_mode": "blendshapes",
+  "epochs": 40,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 8,
+  "min_delta": 0.0001,
+  "seed": 42,
+  "device": "cuda",
+  "workers": 0,
+  "augment": false,
+  "class_weights": true,
+  "max_per_class": null
+}

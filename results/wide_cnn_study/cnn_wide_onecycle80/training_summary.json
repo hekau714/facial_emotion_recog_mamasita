@@ -1,0 +1,12 @@
+{
+  "best_epoch": 58,
+  "best_val_macro_f1": 0.6875263849811261,
+  "epochs_completed": 80,
+  "training_seconds": 1624.9894113999999,
+  "smoke_run": false,
+  "scheduler": "onecycle",
+  "early_stopping": false,
+  "optimizer_steps": 12080,
+  "scheduler_steps": 12080,
+  "planned_optimizer_steps": 12080
+}

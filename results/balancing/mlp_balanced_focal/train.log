@@ -1,0 +1,95 @@
+Epoch 01: train loss=0.6774, val loss=0.5719, val accuracy=0.589, val macro-F1=0.541
+Epoch 02: train loss=0.5962, val loss=0.5553, val accuracy=0.593, val macro-F1=0.531
+Epoch 03: train loss=0.5752, val loss=0.5401, val accuracy=0.602, val macro-F1=0.546
+Epoch 04: train loss=0.5630, val loss=0.5296, val accuracy=0.608, val macro-F1=0.541
+Epoch 05: train loss=0.5627, val loss=0.5325, val accuracy=0.607, val macro-F1=0.546
+Epoch 06: train loss=0.5426, val loss=0.5291, val accuracy=0.607, val macro-F1=0.552
+Epoch 07: train loss=0.5419, val loss=0.5367, val accuracy=0.600, val macro-F1=0.559
+Epoch 08: train loss=0.5354, val loss=0.5406, val accuracy=0.605, val macro-F1=0.556
+Epoch 09: train loss=0.5404, val loss=0.5275, val accuracy=0.606, val macro-F1=0.551
+Epoch 10: train loss=0.5351, val loss=0.5331, val accuracy=0.606, val macro-F1=0.552
+Epoch 11: train loss=0.5227, val loss=0.5240, val accuracy=0.606, val macro-F1=0.552
+Epoch 12: train loss=0.5179, val loss=0.5263, val accuracy=0.612, val macro-F1=0.561
+Epoch 13: train loss=0.5251, val loss=0.5252, val accuracy=0.612, val macro-F1=0.563
+Epoch 14: train loss=0.5267, val loss=0.5273, val accuracy=0.612, val macro-F1=0.560
+Epoch 15: train loss=0.5128, val loss=0.5190, val accuracy=0.614, val macro-F1=0.562
+Epoch 16: train loss=0.5105, val loss=0.5195, val accuracy=0.615, val macro-F1=0.558
+Epoch 17: train loss=0.5124, val loss=0.5219, val accuracy=0.613, val macro-F1=0.560
+Epoch 18: train loss=0.5075, val loss=0.5171, val accuracy=0.616, val macro-F1=0.566
+Epoch 19: train loss=0.5100, val loss=0.5132, val accuracy=0.616, val macro-F1=0.562
+Epoch 20: train loss=0.5043, val loss=0.5171, val accuracy=0.611, val macro-F1=0.558
+Epoch 21: train loss=0.5109, val loss=0.5217, val accuracy=0.612, val macro-F1=0.565
+Epoch 22: train loss=0.5007, val loss=0.5168, val accuracy=0.619, val macro-F1=0.570
+Epoch 23: train loss=0.5106, val loss=0.5167, val accuracy=0.616, val macro-F1=0.565
+Epoch 24: train loss=0.5017, val loss=0.5219, val accuracy=0.614, val macro-F1=0.567
+Epoch 25: train loss=0.5085, val loss=0.5171, val accuracy=0.615, val macro-F1=0.563
+Epoch 26: train loss=0.4910, val loss=0.5184, val accuracy=0.614, val macro-F1=0.560
+Epoch 27: train loss=0.5031, val loss=0.5206, val accuracy=0.613, val macro-F1=0.564
+Epoch 28: train loss=0.5003, val loss=0.5198, val accuracy=0.615, val macro-F1=0.567
+Epoch 29: train loss=0.4985, val loss=0.5182, val accuracy=0.614, val macro-F1=0.562
+Epoch 30: train loss=0.5013, val loss=0.5168, val accuracy=0.618, val macro-F1=0.569
+Early stopping; best validation macro-F1 at epoch 22.
+{
+  "best_epoch": 22,
+  "best_val_macro_f1": 0.5701254054715132,
+  "epochs_completed": 30,
+  "training_seconds": 48.25926199999958,
+  "smoke_run": false,
+  "validation": {
+    "samples": 3833,
+    "accuracy": 0.6190973128098095,
+    "balanced_accuracy": 0.5900372134016003,
+    "macro_precision": 0.5668171807529355,
+    "macro_recall": 0.5900372134016003,
+    "macro_f1": 0.5701254054715132,
+    "weighted_f1": 0.609390109029243,
+    "cross_entropy": 0.9947719051161096,
+    "macro_roc_auc_ovr": 0.862412594662417,
+    "confusion_matrix": [
+      [
+        323,
+        81,
+        60,
+        130,
+        47
+      ],
+      [
+        103,
+        161,
+        34,
+        225,
+        144
+      ],
+      [
+        58,
+        37,
+        1062,
+        58,
+        55
+      ],
+      [
+        136,
+        84,
+        59,
+        460,
+        48
+      ],
+      [
+        19,
+        40,
+        20,
+        22,
+        367
+      ]
+    ],
+    "model": "mlp",
+    "best_epoch": 22,
+    "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+    "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+    "fear_precision": 0.39950372208436724,
+    "fear_recall": 0.2413793103448276,
+    "fear_f1": 0.30093457943925234,
+    "split": "val",
+    "smoke_run": false
+  }
+}

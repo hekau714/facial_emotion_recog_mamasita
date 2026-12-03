@@ -1,0 +1,75 @@
+{
+  "selection": {
+    "preferred": "wide80",
+    "baseline_val_macro_f1": 0.6757524163202863,
+    "wide_val_macro_f1": 0.6875263849811261,
+    "selection_rule": "Prefer the architecture with higher best validation macro-F1; freeze the preference before new test evaluation.",
+    "baseline_checkpoint_sha256": "66f17bb349701bd4ef53d1fe883169571d6ff826f9f6c73fb52dcc61a49e7b00",
+    "wide_checkpoint_sha256": "a36f7c4eebbc78a4be6deea5248ec9672c93766a824abedf440d62d1f96ccf92",
+    "test_results_used_for_selection": false,
+    "frozen_at_utc": "2026-12-03T20:47:45.159413+00:00"
+  },
+  "results": [
+    {
+      "name": "small80",
+      "channels": "32-64-128",
+      "parameters": 435109,
+      "preferred_by_validation": false,
+      "epochs_completed": 80,
+      "best_epoch": 61,
+      "val_macro_f1": 0.6757524163202863,
+      "test_macro_precision": 0.6875070095738044,
+      "test_macro_recall": 0.6975959785870922,
+      "test_macro_f1": 0.6913544997989177,
+      "test_accuracy": 0.720281543274244,
+      "test_samples": 3836,
+      "fear_precision": 0.5629139072847682,
+      "fear_recall": 0.5190839694656488,
+      "fear_f1": 0.5401111993645751,
+      "training_seconds": 1336.0255633000015
+    },
+    {
+      "name": "wide80",
+      "channels": "64-128-256-512",
+      "parameters": 5276741,
+      "preferred_by_validation": true,
+      "epochs_completed": 80,
+      "best_epoch": 58,
+      "val_macro_f1": 0.6875263849811261,
+      "test_macro_precision": 0.7008542742235806,
+      "test_macro_recall": 0.7057262502157625,
+      "test_macro_f1": 0.7017145863913676,
+      "test_accuracy": 0.7335766423357665,
+      "test_samples": 3836,
+      "fear_precision": 0.5985130111524164,
+      "fear_recall": 0.4916030534351145,
+      "fear_f1": 0.539815590947192,
+      "training_seconds": 1624.9894113999999
+    }
+  ],
+  "verification": {
+    "small80_checkpoint_unchanged": true,
+    "mlp_checkpoint_unchanged": true,
+    "manifest_unchanged": true,
+    "feature_archive_unchanged": true,
+    "training_sources_unchanged": true,
+    "all_80_epochs_completed": true,
+    "identical_12080_update_lr_traces": true,
+    "identical_per_epoch_training_class_counts": true,
+    "same_validation_and_test_ids_and_labels": true,
+    "new_test_report_created_after_selection": true,
+    "wide_checkpoint_has_expected_channels": true
+  },
+  "changes": {
+    "output_dir": {
+      "before": "results\\schedule_study\\cnn_onecycle80",
+      "after": "results\\wide_cnn_study\\cnn_wide_onecycle80"
+    },
+    "cnn_variant": {
+      "before": "small",
+      "after": "wide"
+    }
+  },
+  "architecture_change": "Three stages 32-64-128 become four stages 64-128-256-512. Each stage retains two Conv-BN-ReLU blocks, max pooling and dropout. The 3x3 pooling grid and 128-unit dense-head design remain.",
+  "controls": "Both CNNs use 80 epochs, identical OneCycle settings, batch 128, seed 42, 48x48 grayscale images, original labels, balanced sampling, mild augmentation, unsmoothed CE and weight decay 0.0001."
+}

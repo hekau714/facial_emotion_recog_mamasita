@@ -1,0 +1,80 @@
+{
+  "selection": {
+    "preferred": "cnn_onecycle80",
+    "selection_rule": "Compare best validation macro-F1; freeze the preference before evaluating the new test predictions.",
+    "baseline_val_macro_f1": 0.6445653633468109,
+    "onecycle80_val_macro_f1": 0.6757524163202863,
+    "baseline_checkpoint_sha256": "bf40cd9fdde7478909d920b21dbd78d5c6690866327ec9b7e91defeb29cc7ba6",
+    "new_checkpoint_sha256": "66f17bb349701bd4ef53d1fe883169571d6ff826f9f6c73fb52dcc61a49e7b00",
+    "test_results_used_for_selection": false,
+    "frozen_at_utc": "2026-12-03T20:03:57.386996+00:00"
+  },
+  "results": [
+    {
+      "name": "cnn_balanced_ce_40",
+      "preferred_by_validation": false,
+      "epochs_completed": 40,
+      "best_epoch": 35,
+      "val_macro_f1": 0.6445653633468109,
+      "test_macro_precision": 0.6605474082439755,
+      "test_macro_recall": 0.6669737465056553,
+      "test_macro_f1": 0.6614210704202883,
+      "test_accuracy": 0.6947340980187695,
+      "test_samples": 3836,
+      "fear_precision": 0.5329768270944741,
+      "fear_recall": 0.45648854961832064,
+      "fear_f1": 0.4917763157894737,
+      "training_seconds": 670.9725975999991
+    },
+    {
+      "name": "cnn_onecycle80",
+      "preferred_by_validation": true,
+      "epochs_completed": 80,
+      "best_epoch": 61,
+      "val_macro_f1": 0.6757524163202863,
+      "test_macro_precision": 0.6875070095738044,
+      "test_macro_recall": 0.6975959785870922,
+      "test_macro_f1": 0.6913544997989177,
+      "test_accuracy": 0.720281543274244,
+      "test_samples": 3836,
+      "fear_precision": 0.5629139072847682,
+      "fear_recall": 0.5190839694656488,
+      "fear_f1": 0.5401111993645751,
+      "training_seconds": 1336.0255633000015
+    }
+  ],
+  "verification": {
+    "baseline_checkpoint_unchanged": true,
+    "manifest_unchanged": true,
+    "feature_archive_unchanged": true,
+    "training_sources_unchanged": true,
+    "all_80_epochs_completed": true,
+    "one_scheduler_step_per_optimizer_update": true,
+    "selected_checkpoint_scheduler_steps": true,
+    "new_test_report_created_after_selection": true,
+    "same_validation_and_test_ids_and_labels": true
+  },
+  "recipe_changes": {
+    "output_dir": {
+      "before": "results\\balancing\\cnn_balanced_ce",
+      "after": "results\\schedule_study\\cnn_onecycle80"
+    },
+    "epochs": {
+      "before": 40,
+      "after": 80
+    },
+    "scheduler": {
+      "before": "plateau",
+      "after": "onecycle"
+    },
+    "early_stopping": {
+      "before": true,
+      "after": false
+    },
+    "max_learning_rate": {
+      "before": null,
+      "after": 0.002
+    }
+  },
+  "controls": "Same CNN, 48x48 inputs, balanced sampler, seed 42, batch 128, mild augmentation, original labels, CE without smoothing, AdamW weight decay 0.0001. Fresh seeded initialization."
+}

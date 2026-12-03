@@ -1,0 +1,11 @@
+{
+  "baseline_checkpoint_unchanged": true,
+  "manifest_unchanged": true,
+  "feature_archive_unchanged": true,
+  "training_sources_unchanged": true,
+  "all_80_epochs_completed": true,
+  "one_scheduler_step_per_optimizer_update": true,
+  "selected_checkpoint_scheduler_steps": true,
+  "new_test_report_created_after_selection": true,
+  "same_validation_and_test_ids_and_labels": true
+}

@@ -1,0 +1,76 @@
+{
+  "baseline_run": "results\\balancing\\cnn_balanced_ce",
+  "baseline_checkpoint_sha256": "bf40cd9fdde7478909d920b21dbd78d5c6690866327ec9b7e91defeb29cc7ba6",
+  "config": {
+    "model": "cnn",
+    "prepared_dir": "datasets/prepared",
+    "features_path": "datasets/features.npz",
+    "raw_root": null,
+    "output_dir": "results\\schedule_study\\cnn_onecycle80",
+    "feature_mode": "blendshapes",
+    "epochs": 80,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 8,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "device": "cuda",
+    "workers": 0,
+    "augment": true,
+    "class_weights": false,
+    "max_per_class": null,
+    "sampling": "balanced",
+    "loss": "cross_entropy",
+    "focal_gamma": 2.0,
+    "training_review": null,
+    "scheduler": "onecycle",
+    "early_stopping": false,
+    "max_learning_rate": 0.002,
+    "onecycle_pct_start": 0.3,
+    "onecycle_div_factor": 25.0,
+    "onecycle_final_div_factor": 10000.0
+  },
+  "recipe_changes": {
+    "output_dir": {
+      "before": "results\\balancing\\cnn_balanced_ce",
+      "after": "results\\schedule_study\\cnn_onecycle80"
+    },
+    "epochs": {
+      "before": 40,
+      "after": 80
+    },
+    "scheduler": {
+      "before": "plateau",
+      "after": "onecycle"
+    },
+    "early_stopping": {
+      "before": true,
+      "after": false
+    },
+    "max_learning_rate": {
+      "before": null,
+      "after": 0.002
+    }
+  },
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "source_snapshot": {
+    "training.py": "1570472390b86f76cf0a34aa383f3c71caa10e623ea896ab34ff1f05983dae6d",
+    "datasets.py": "031a6ca667d3e512ae4bcc6c58ec0c85581c6b390ffce1cac8dea61400f571c5",
+    "data.py": "50f2f821ecf6b53f27c90f87133cceb2aec1c1adc0aadf9f50712096d9c1b143",
+    "models.py": "3d595dbc5c89ee92a574a56516babd35dc5aecc54b3180ec84a1e30ff8a59df0",
+    "losses.py": "42997a3390092a6f88c14aa6c7988bbfe84cff0eec1bd15d0d715292c2897304",
+    "schedule_study.py": "d1a75967083a3b8a44fe225d79c6e491712b9b49e390fa47fd1ab5c82d8d78b8"
+  },
+  "selection_rule": "Compare best validation macro-F1; freeze the preference before evaluating the new test predictions.",
+  "controls": "Same CNN, 48x48 inputs, balanced sampler, seed 42, batch 128, mild augmentation, original labels, CE without smoothing, AdamW weight decay 0.0001. Fresh seeded initialization.",
+  "onecycle": {
+    "max_lr": 0.002,
+    "pct_start": 0.3,
+    "div_factor": 25,
+    "final_div_factor": 10000,
+    "anneal_strategy": "cos",
+    "cycle_momentum": false
+  }
+}

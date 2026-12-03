@@ -1,0 +1,36 @@
+{
+  "reviewed": 100,
+  "random_examples": 50,
+  "targeted_model_disagreements": 50,
+  "actions": {
+    "retain": 71,
+    "relabel": 25,
+    "exclude": 4
+  },
+  "scope": "Training rows only; optional reviewed-label experiment. Original data, feature labels, validation and test labels unchanged.",
+  "annotation_basis": "Single visual review of visible expression and image type; corrections are proposed training targets, not independent ground truth or claims about internal emotion.",
+  "sampling_limitation": "Half the examples were targeted disagreements, so correction frequency is not an estimate of overall dataset label noise.",
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "cnn": {
+    "original_training_samples": 19240,
+    "reviewed_training_samples": 19236,
+    "reviewed_class_counts": {
+      "happy": 6179,
+      "sad": 4135,
+      "angry": 3299,
+      "surprised": 2267,
+      "fear": 3356
+    }
+  },
+  "mlp": {
+    "original_training_samples": 17885,
+    "reviewed_training_samples": 17882,
+    "reviewed_class_counts": {
+      "happy": 6014,
+      "sad": 3674,
+      "angry": 2984,
+      "surprised": 2154,
+      "fear": 3056
+    }
+  }
+}

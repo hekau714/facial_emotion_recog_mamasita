@@ -1,0 +1,97 @@
+Epoch 01: train loss=1.1912, val loss=1.0227, val accuracy=0.586, val macro-F1=0.540
+Epoch 02: train loss=1.0816, val loss=0.9998, val accuracy=0.593, val macro-F1=0.539
+Epoch 03: train loss=1.0520, val loss=0.9849, val accuracy=0.599, val macro-F1=0.551
+Epoch 04: train loss=1.0373, val loss=0.9659, val accuracy=0.604, val macro-F1=0.542
+Epoch 05: train loss=1.0393, val loss=0.9696, val accuracy=0.604, val macro-F1=0.545
+Epoch 06: train loss=1.0116, val loss=0.9652, val accuracy=0.609, val macro-F1=0.557
+Epoch 07: train loss=1.0099, val loss=0.9722, val accuracy=0.603, val macro-F1=0.560
+Epoch 08: train loss=1.0043, val loss=0.9784, val accuracy=0.603, val macro-F1=0.556
+Epoch 09: train loss=1.0077, val loss=0.9627, val accuracy=0.608, val macro-F1=0.554
+Epoch 10: train loss=1.0026, val loss=0.9725, val accuracy=0.609, val macro-F1=0.559
+Epoch 11: train loss=0.9897, val loss=0.9615, val accuracy=0.611, val macro-F1=0.564
+Epoch 12: train loss=0.9802, val loss=0.9690, val accuracy=0.612, val macro-F1=0.566
+Epoch 13: train loss=0.9941, val loss=0.9594, val accuracy=0.612, val macro-F1=0.569
+Epoch 14: train loss=0.9966, val loss=0.9703, val accuracy=0.604, val macro-F1=0.557
+Epoch 15: train loss=0.9803, val loss=0.9551, val accuracy=0.613, val macro-F1=0.566
+Epoch 16: train loss=0.9715, val loss=0.9502, val accuracy=0.614, val macro-F1=0.559
+Epoch 17: train loss=0.9757, val loss=0.9549, val accuracy=0.614, val macro-F1=0.567
+Epoch 18: train loss=0.9633, val loss=0.9441, val accuracy=0.616, val macro-F1=0.568
+Epoch 19: train loss=0.9670, val loss=0.9401, val accuracy=0.619, val macro-F1=0.571
+Epoch 20: train loss=0.9566, val loss=0.9522, val accuracy=0.615, val macro-F1=0.568
+Epoch 21: train loss=0.9670, val loss=0.9542, val accuracy=0.617, val macro-F1=0.573
+Epoch 22: train loss=0.9526, val loss=0.9422, val accuracy=0.620, val macro-F1=0.573
+Epoch 23: train loss=0.9643, val loss=0.9494, val accuracy=0.620, val macro-F1=0.573
+Epoch 24: train loss=0.9497, val loss=0.9548, val accuracy=0.622, val macro-F1=0.580
+Epoch 25: train loss=0.9594, val loss=0.9505, val accuracy=0.617, val macro-F1=0.565
+Epoch 26: train loss=0.9380, val loss=0.9454, val accuracy=0.615, val macro-F1=0.560
+Epoch 27: train loss=0.9538, val loss=0.9495, val accuracy=0.622, val macro-F1=0.577
+Epoch 28: train loss=0.9471, val loss=0.9576, val accuracy=0.612, val macro-F1=0.566
+Epoch 29: train loss=0.9432, val loss=0.9505, val accuracy=0.620, val macro-F1=0.569
+Epoch 30: train loss=0.9443, val loss=0.9472, val accuracy=0.619, val macro-F1=0.571
+Epoch 31: train loss=0.9416, val loss=0.9489, val accuracy=0.618, val macro-F1=0.573
+Epoch 32: train loss=0.9415, val loss=0.9556, val accuracy=0.615, val macro-F1=0.567
+Early stopping; best validation macro-F1 at epoch 24.
+{
+  "best_epoch": 24,
+  "best_val_macro_f1": 0.5800576818249447,
+  "epochs_completed": 32,
+  "training_seconds": 52.86743059999935,
+  "smoke_run": false,
+  "validation": {
+    "samples": 3833,
+    "accuracy": 0.6217062353248108,
+    "balanced_accuracy": 0.596615677339893,
+    "macro_precision": 0.5770403804136102,
+    "macro_recall": 0.596615677339893,
+    "macro_f1": 0.5800576818249447,
+    "weighted_f1": 0.6182323287661129,
+    "cross_entropy": 0.9548363574755939,
+    "macro_roc_auc_ovr": 0.8650308097040931,
+    "confusion_matrix": [
+      [
+        335,
+        89,
+        40,
+        137,
+        40
+      ],
+      [
+        106,
+        187,
+        26,
+        214,
+        134
+      ],
+      [
+        54,
+        45,
+        1020,
+        78,
+        73
+      ],
+      [
+        122,
+        97,
+        43,
+        485,
+        40
+      ],
+      [
+        26,
+        45,
+        19,
+        22,
+        356
+      ]
+    ],
+    "model": "mlp",
+    "best_epoch": 24,
+    "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+    "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+    "fear_precision": 0.4038876889848812,
+    "fear_recall": 0.280359820089955,
+    "fear_f1": 0.3309734513274336,
+    "split": "val",
+    "smoke_run": false
+  }
+}

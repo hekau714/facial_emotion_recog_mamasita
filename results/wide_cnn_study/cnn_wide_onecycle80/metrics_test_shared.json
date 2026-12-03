@@ -1,0 +1,66 @@
+{
+  "samples": 3836,
+  "accuracy": 0.7335766423357665,
+  "balanced_accuracy": 0.7057262502157625,
+  "macro_precision": 0.7008542742235806,
+  "macro_recall": 0.7057262502157625,
+  "macro_f1": 0.7017145863913676,
+  "weighted_f1": 0.7313472496393328,
+  "cross_entropy": 1.0828388722106865,
+  "macro_roc_auc_ovr": 0.9233453498451718,
+  "confusion_matrix": [
+    [
+      430,
+      58,
+      24,
+      111,
+      16
+    ],
+    [
+      102,
+      322,
+      25,
+      138,
+      68
+    ],
+    [
+      31,
+      18,
+      1181,
+      33,
+      28
+    ],
+    [
+      133,
+      98,
+      35,
+      506,
+      13
+    ],
+    [
+      11,
+      42,
+      29,
+      9,
+      375
+    ]
+  ],
+  "forward_ms_median": 1.7014499999277177,
+  "benchmark_repeats": 30,
+  "benchmark_scope": "batch=1 model forward only; excludes face detection, preprocessing and transfers",
+  "parameters": 5276741,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4060",
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "classes": [
+    "angry",
+    "fear",
+    "happy",
+    "sad",
+    "surprised"
+  ],
+  "model": "cnn",
+  "best_epoch": 58,
+  "smoke_run": false
+}

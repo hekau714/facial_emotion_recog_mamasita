@@ -1,0 +1,11 @@
+{
+  "split": "train",
+  "random_per_class": 10,
+  "hard_per_class": 10,
+  "candidate_count": 100,
+  "seed": 42,
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "selection_model": "original CNN checkpoint",
+  "labels_changed": 0,
+  "policy": "Review visible expression and image quality. Disagreement alone never changes a label."
+}

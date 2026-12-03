@@ -1,0 +1,76 @@
+{
+  "baseline_run": "results\\schedule_study\\cnn_onecycle80",
+  "baseline_checkpoint_sha256": "66f17bb349701bd4ef53d1fe883169571d6ff826f9f6c73fb52dcc61a49e7b00",
+  "mlp_checkpoint_sha256": "333d82613b9c73c3d1a208c7dee8f88b4dec0552a375c767e9c043d0179c99ff",
+  "config": {
+    "model": "cnn",
+    "prepared_dir": "datasets/prepared",
+    "features_path": "datasets/features.npz",
+    "raw_root": null,
+    "output_dir": "results\\wide_cnn_study\\cnn_wide_onecycle80",
+    "feature_mode": "blendshapes",
+    "epochs": 80,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 8,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "device": "cuda",
+    "workers": 0,
+    "augment": true,
+    "class_weights": false,
+    "max_per_class": null,
+    "sampling": "balanced",
+    "loss": "cross_entropy",
+    "focal_gamma": 2.0,
+    "training_review": null,
+    "scheduler": "onecycle",
+    "early_stopping": false,
+    "max_learning_rate": 0.002,
+    "onecycle_pct_start": 0.3,
+    "onecycle_div_factor": 25.0,
+    "onecycle_final_div_factor": 10000.0,
+    "cnn_variant": "wide"
+  },
+  "changes": {
+    "output_dir": {
+      "before": "results\\schedule_study\\cnn_onecycle80",
+      "after": "results\\wide_cnn_study\\cnn_wide_onecycle80"
+    },
+    "cnn_variant": {
+      "before": "small",
+      "after": "wide"
+    }
+  },
+  "channels": {
+    "small": [
+      32,
+      64,
+      128
+    ],
+    "wide": [
+      64,
+      128,
+      256,
+      512
+    ]
+  },
+  "parameters": {
+    "small": 435109,
+    "wide": 5276741
+  },
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "source_snapshot": {
+    "training.py": "4c3a21556081ed9cf55f8bca8e319ca3e05e34677c14b38372acebabc65175a0",
+    "models.py": "4d62148b6a4db3d9de19e3b818c4895bdf939575b4d963c7b86695a3524c1d65",
+    "data.py": "50f2f821ecf6b53f27c90f87133cceb2aec1c1adc0aadf9f50712096d9c1b143",
+    "datasets.py": "031a6ca667d3e512ae4bcc6c58ec0c85581c6b390ffce1cac8dea61400f571c5",
+    "losses.py": "42997a3390092a6f88c14aa6c7988bbfe84cff0eec1bd15d0d715292c2897304",
+    "width_study.py": "a3a06b0a78f1f41c11732fa760efaa21ce8fa371658d6b8c0a65cc100954f294"
+  },
+  "selection_rule": "Prefer the architecture with higher best validation macro-F1; freeze the preference before new test evaluation.",
+  "controls": "Both CNNs use 80 epochs, identical OneCycle settings, batch 128, seed 42, 48x48 grayscale images, original labels, balanced sampling, mild augmentation, unsmoothed CE and weight decay 0.0001.",
+  "architecture_change": "Three stages 32-64-128 become four stages 64-128-256-512. Each stage retains two Conv-BN-ReLU blocks, max pooling and dropout. The 3x3 pooling grid and 128-unit dense-head design remain."
+}

@@ -1,0 +1,10 @@
+{
+  "preferred": "cnn_onecycle80",
+  "selection_rule": "Compare best validation macro-F1; freeze the preference before evaluating the new test predictions.",
+  "baseline_val_macro_f1": 0.6445653633468109,
+  "onecycle80_val_macro_f1": 0.6757524163202863,
+  "baseline_checkpoint_sha256": "bf40cd9fdde7478909d920b21dbd78d5c6690866327ec9b7e91defeb29cc7ba6",
+  "new_checkpoint_sha256": "66f17bb349701bd4ef53d1fe883169571d6ff826f9f6c73fb52dcc61a49e7b00",
+  "test_results_used_for_selection": false,
+  "frozen_at_utc": "2026-12-03T20:03:57.386996+00:00"
+}

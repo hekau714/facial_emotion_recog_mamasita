@@ -1,0 +1,66 @@
+{
+  "samples": 3836,
+  "accuracy": 0.616266944734098,
+  "balanced_accuracy": 0.5887083453735957,
+  "macro_precision": 0.5708868888969841,
+  "macro_recall": 0.5887083453735957,
+  "macro_f1": 0.5737978043338495,
+  "weighted_f1": 0.6123445225113158,
+  "cross_entropy": 0.9535244873753409,
+  "macro_roc_auc_ovr": 0.8647870927170928,
+  "confusion_matrix": [
+    [
+      325,
+      59,
+      48,
+      154,
+      53
+    ],
+    [
+      112,
+      191,
+      48,
+      180,
+      124
+    ],
+    [
+      51,
+      46,
+      1037,
+      91,
+      66
+    ],
+    [
+      122,
+      122,
+      49,
+      459,
+      33
+    ],
+    [
+      31,
+      37,
+      20,
+      26,
+      352
+    ]
+  ],
+  "forward_ms_median": 0.4514999991442892,
+  "benchmark_repeats": 30,
+  "benchmark_scope": "batch=1 model forward only; excludes face detection, preprocessing and transfers",
+  "parameters": 17669,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4060",
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "classes": [
+    "angry",
+    "fear",
+    "happy",
+    "sad",
+    "surprised"
+  ],
+  "model": "mlp",
+  "best_epoch": 24,
+  "smoke_run": false
+}

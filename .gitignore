@@ -1,1 +1,15 @@
 datasets/
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+results/**/best.pt
+# Publish only the three selected, evaluated models.
+!results/schedule_study/cnn_onecycle80/best.pt
+!results/wide_cnn_study/cnn_wide_onecycle80/best.pt
+!results/balancing/mlp_balanced_ce/best.pt
+results/**/predictions_*.npz
+results/smoke/

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "classes": [
+    "angry",
+    "fear",
+    "happy",
+    "sad",
+    "surprised"
+  ],
+  "seed": 42,
+  "val_fraction": 0.15,
+  "test_fraction": 0.15,
+  "raw_root": "D:\\facial_emotion_recog_mamasita\\datasets\\samithsachidanandan\\human-face-emotions\\versions\\2\\Data",
+  "features_path": "D:\\facial_emotion_recog_mamasita\\datasets\\features.npz",
+  "features_sha256": "3e075eca0a378e2d0817be4f04788185e56dd7456828704d227f49cbb5fa9647",
+  "manifest_sha256": "8f75d7d2ef0e485bc3524d988eb3f683fb7e3dd33a3e37352b28c2fa82555ceb",
+  "archive_samples": 53820,
+  "archive_class_counts": {
+    "angry": 8972,
+    "fear": 8894,
+    "happy": 17490,
+    "sad": 10798,
+    "surprised": 7666
+  },
+  "raw_file_counts": {
+    "angry": 10148,
+    "fear": 9732,
+    "happy": 18439,
+    "sad": 12553,
+    "surprised": 8227
+  },
+  "valid_image_counts": {
+    "angry": 9906,
+    "fear": 9714,
+    "happy": 17978,
+    "sad": 12154,
+    "surprised": 8004
+  },
+  "conflicting_pixel_groups": 44,
+  "duplicate_copies_removed": 30018,
+  "excluded_reasons": {
+    "not_png": 1335,
+    "not_48x48": 8,
+    "duplicate_pixels": 30018,
+    "conflicting_labels": 252
+  },
+  "unmatched_feature_rows": 0,
+  "unmatched_feature_examples": [],
+  "retained_images": 27486,
+  "split_counts": {
+    "train": {
+      "images": 19240,
+      "with_features": 17885
+    },
+    "val": {
+      "images": 4123,
+      "with_features": 3833
+    },
+    "test": {
+      "images": 4123,
+      "with_features": 3836
+    }
+  },
+  "limitations": [
+    "Exact decoded-pixel duplicates are removed; near-duplicates may remain.",
+    "Identity metadata is unavailable, so this is not a subject-disjoint split.",
+    "External features are matched by class and filename; extraction provenance is not verified."
+  ]
+}

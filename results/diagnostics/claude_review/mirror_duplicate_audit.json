@@ -1,0 +1,8 @@
+{
+  "retained_images_checked": 27486,
+  "exact_horizontal_mirror_pairs": 0,
+  "cross_split_pairs": 0,
+  "cross_label_pairs": 0,
+  "pairs": [],
+  "scope": "Decoded 48x48 grayscale pixels, exact horizontal reflection only; excludes near matches, rotations and crop changes."
+}

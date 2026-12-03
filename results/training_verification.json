@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "source_fingerprints_unchanged": true,
+  "feature_archive_unchanged": true,
+  "shared_test_ids_and_labels_verified": true,
+  "saved_metrics_recomputed": true,
+  "models": {
+    "cnn": {
+      "checkpoint_sha256": "2a764c7f23219e188fb3a12dad1b65a29fbb966f843e57d41f659953dbe0fa73",
+      "epochs_completed": 30,
+      "best_epoch": 22,
+      "best_val_macro_f1": 0.6277846467213,
+      "training_seconds": 513.8731354000001,
+      "test_samples": 3836,
+      "test_accuracy": 0.6746611053180396,
+      "test_macro_f1": 0.63642643514553
+    },
+    "mlp": {
+      "checkpoint_sha256": "41ba3788c9a50f1753ab345c111aba6dd2c6ee1300c8b7f2cfbee5f3ef553959",
+      "epochs_completed": 14,
+      "best_epoch": 6,
+      "best_val_macro_f1": 0.5654072050660736,
+      "training_seconds": 22.241874700000153,
+      "test_samples": 3836,
+      "test_accuracy": 0.6131386861313869,
+      "test_macro_f1": 0.5736482170627198
+    }
+  }
+}

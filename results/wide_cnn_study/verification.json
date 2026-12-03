@@ -1,0 +1,13 @@
+{
+  "small80_checkpoint_unchanged": true,
+  "mlp_checkpoint_unchanged": true,
+  "manifest_unchanged": true,
+  "feature_archive_unchanged": true,
+  "training_sources_unchanged": true,
+  "all_80_epochs_completed": true,
+  "identical_12080_update_lr_traces": true,
+  "identical_per_epoch_training_class_counts": true,
+  "same_validation_and_test_ids_and_labels": true,
+  "new_test_report_created_after_selection": true,
+  "wide_checkpoint_has_expected_channels": true
+}
